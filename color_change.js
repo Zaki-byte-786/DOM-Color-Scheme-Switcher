@@ -15,7 +15,9 @@ buttons.forEach(function(val){
         else if(e.target.id === 'blue'){
             body.style.backgroundColor = e.target.id;
         }
-        else body.style.backgroundColor = 'yellow';
+        else if(e.target.id === 'yellow'){
+            body.style.backgroundColor = e.target.id;
+        }
     });
 })
 
